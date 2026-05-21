@@ -1,0 +1,14 @@
+# Compiled binary
+mygit
+
+# Test artifacts
+test.txt
+
+# OS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
